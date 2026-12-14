@@ -4,6 +4,15 @@ IT technician working on systems, automation and applied AI.
 
 Technicien TI : systèmes, automatisation et IA appliquée.
 
+## Selected projects · Projets en vedette
+
+| Project · Projet | English | Français |
+| --- | --- | --- |
+| [ReelCortex](https://github.com/Sd-tech-Sol/reelcortex) | Turn short videos into searchable Markdown notes. [Explore the Atlas](https://sd-tech-sol.github.io/reelcortex/atlas-immersive.html) | Transforme tes vidéos courtes en notes Markdown. [Explorer l’Atlas](https://sd-tech-sol.github.io/reelcortex/atlas-immersif.html) |
+| [FileTopo](https://github.com/Sd-tech-Sol/FileTopo) | Map a Windows folder using only file metadata. [Alpha source](https://github.com/Sd-tech-Sol/FileTopo/releases/tag/v0.1.0-alpha.1) | Visualise un dossier Windows à partir de ses métadonnées. [Code source de l’alpha](https://github.com/Sd-tech-Sol/FileTopo/releases/tag/v0.1.0-alpha.1) |
+| [BrainForgeMD](https://github.com/Sd-tech-Sol/BrainForgeMD) | Convert documents to Markdown and trace each excerpt back to its source. | Convertis des documents en Markdown et retrouve la source de chaque extrait. [Guide en français](https://github.com/Sd-tech-Sol/BrainForgeMD/blob/main/README.fr.md) |
+| [ClipPull](https://github.com/Sd-tech-Sol/ClipPull) | Queue authorized media downloads on Windows. [Portable app](https://github.com/Sd-tech-Sol/ClipPull/releases/latest) | Télécharge en lot les médias autorisés sous Windows. [Application portable](https://github.com/Sd-tech-Sol/ClipPull/releases/latest) |
+
 ---
 
 <div align="center">
